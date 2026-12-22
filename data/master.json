@@ -1,0 +1,1951 @@
+{
+ "settings": {
+  "clinic": "Klinik Dr. Becker am Möhnesee (Demo)",
+  "days": [
+   "Mo",
+   "Di",
+   "Mi",
+   "Do",
+   "Fr"
+  ],
+  "day_start": 450,
+  "day_end": 1050,
+  "lunch_start": 720,
+  "lunch_end": 780,
+  "grid": 15,
+  "buffer": 5
+ },
+ "therapists": [
+  {
+   "id": "T01",
+   "name": "Anna Hoffmann",
+   "role": "Physiotherapie",
+   "qualifications": [
+    "Physio"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 450,
+   "end": 960,
+   "max_minutes": 1650
+  },
+  {
+   "id": "T02",
+   "name": "Markus Schäfer",
+   "role": "Physiotherapie",
+   "qualifications": [
+    "Physio"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 510,
+   "end": 1050,
+   "max_minutes": 1650
+  },
+  {
+   "id": "T03",
+   "name": "Julia Wagner",
+   "role": "Physiotherapie",
+   "qualifications": [
+    "Physio"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "start": 450,
+   "end": 990,
+   "max_minutes": 1440
+  },
+  {
+   "id": "T04",
+   "name": "Lukas Neumann",
+   "role": "Physiotherapie",
+   "qualifications": [
+    "Physio"
+   ],
+   "days": [
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 1050,
+   "max_minutes": 1440
+  },
+  {
+   "id": "T05",
+   "name": "Sarah König",
+   "role": "Sporttherapie",
+   "qualifications": [
+    "Sport"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 450,
+   "end": 990,
+   "max_minutes": 1650
+  },
+  {
+   "id": "T06",
+   "name": "Jan Richter",
+   "role": "Sporttherapie",
+   "qualifications": [
+    "Sport"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 510,
+   "end": 1050,
+   "max_minutes": 1650
+  },
+  {
+   "id": "T07",
+   "name": "Dr. Katrin Wolf",
+   "role": "Psychologie",
+   "qualifications": [
+    "Psychologie"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 1020,
+   "max_minutes": 1650
+  },
+  {
+   "id": "T08",
+   "name": "Michael Braun",
+   "role": "Psychologie",
+   "qualifications": [
+    "Psychologie"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "start": 480,
+   "end": 1050,
+   "max_minutes": 1440
+  },
+  {
+   "id": "T09",
+   "name": "Lena Zimmermann",
+   "role": "Psychologie",
+   "qualifications": [
+    "Psychologie"
+   ],
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 1020,
+   "max_minutes": 1200
+  },
+  {
+   "id": "T10",
+   "name": "Petra Krüger",
+   "role": "Ergotherapie",
+   "qualifications": [
+    "Ergo"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 990,
+   "max_minutes": 1500
+  },
+  {
+   "id": "T11",
+   "name": "Nina Hartmann",
+   "role": "Ernährungsberatung",
+   "qualifications": [
+    "Ernährung"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 1020,
+   "max_minutes": 1200
+  },
+  {
+   "id": "T12",
+   "name": "Dr. Stefan Lange",
+   "role": "Oberarzt",
+   "qualifications": [
+    "Arzt"
+   ],
+   "days": [
+    "Di",
+    "Do"
+   ],
+   "start": 780,
+   "end": 1050,
+   "max_minutes": 300
+  },
+  {
+   "id": "T13",
+   "name": "Eva Schulz",
+   "role": "Physio- und Sporttherapie",
+   "qualifications": [
+    "Physio",
+    "Sport"
+   ],
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "start": 480,
+   "end": 1020,
+   "max_minutes": 1650
+  }
+ ],
+ "rooms": [
+  {
+   "id": "R01",
+   "name": "Bewegungsbad",
+   "capacity": 12,
+   "features": [
+    "Wasser"
+   ]
+  },
+  {
+   "id": "R02",
+   "name": "Gymnastikhalle",
+   "capacity": 16,
+   "features": [
+    "Halle"
+   ]
+  },
+  {
+   "id": "R03",
+   "name": "MTT-Trainingsfläche",
+   "capacity": 10,
+   "features": [
+    "Geräte"
+   ]
+  },
+  {
+   "id": "R04",
+   "name": "Treffpunkt Seeufer",
+   "capacity": 15,
+   "features": [
+    "Outdoor"
+   ]
+  },
+  {
+   "id": "R05",
+   "name": "Gruppenraum Seeblick",
+   "capacity": 12,
+   "features": [
+    "Gruppe",
+    "Entspannung"
+   ]
+  },
+  {
+   "id": "R06",
+   "name": "Gruppenraum Arnsberger Wald",
+   "capacity": 10,
+   "features": [
+    "Gruppe"
+   ]
+  },
+  {
+   "id": "R07",
+   "name": "Entspannungsraum",
+   "capacity": 12,
+   "features": [
+    "Entspannung"
+   ]
+  },
+  {
+   "id": "R08",
+   "name": "Ergotherapie-Werkstatt",
+   "capacity": 8,
+   "features": [
+    "Ergo"
+   ]
+  },
+  {
+   "id": "R09",
+   "name": "Lehrküche",
+   "capacity": 8,
+   "features": [
+    "Küche"
+   ]
+  },
+  {
+   "id": "R10",
+   "name": "Vortragssaal",
+   "capacity": 45,
+   "features": [
+    "Vortrag"
+   ]
+  },
+  {
+   "id": "R11",
+   "name": "Behandlungsraum 1",
+   "capacity": 1,
+   "features": [
+    "Einzel"
+   ]
+  },
+  {
+   "id": "R12",
+   "name": "Behandlungsraum 2",
+   "capacity": 1,
+   "features": [
+    "Einzel"
+   ]
+  },
+  {
+   "id": "R13",
+   "name": "Behandlungsraum 3",
+   "capacity": 1,
+   "features": [
+    "Einzel"
+   ]
+  },
+  {
+   "id": "R14",
+   "name": "Gesprächsraum 1",
+   "capacity": 1,
+   "features": [
+    "Gespräch"
+   ]
+  },
+  {
+   "id": "R15",
+   "name": "Gesprächsraum 2",
+   "capacity": 1,
+   "features": [
+    "Gespräch"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "id": "K01",
+   "name": "Wassergymnastik",
+   "category": "Wasser",
+   "duration": 45,
+   "max_participants": 12,
+   "room_feature": "Wasser",
+   "qualification": "Physio",
+   "earliest": 480,
+   "latest": 1020,
+   "max_per_day": 2
+  },
+  {
+   "id": "K02",
+   "name": "Rückenschule",
+   "category": "Bewegung",
+   "duration": 45,
+   "max_participants": 14,
+   "room_feature": "Halle",
+   "qualification": "Physio",
+   "earliest": 480,
+   "latest": 1050,
+   "max_per_day": 2
+  },
+  {
+   "id": "K03",
+   "name": "Medizinische Trainingstherapie",
+   "category": "Training",
+   "duration": 60,
+   "max_participants": 10,
+   "room_feature": "Geräte",
+   "qualification": "Sport",
+   "earliest": 450,
+   "latest": 1050,
+   "max_per_day": 3
+  },
+  {
+   "id": "K04",
+   "name": "Nordic Walking am See",
+   "category": "Bewegung",
+   "duration": 60,
+   "max_participants": 12,
+   "room_feature": "Outdoor",
+   "qualification": "Sport",
+   "earliest": 480,
+   "latest": 990,
+   "max_per_day": 2
+  },
+  {
+   "id": "K05",
+   "name": "Qi Gong",
+   "category": "Entspannung",
+   "duration": 45,
+   "max_participants": 12,
+   "room_feature": "Halle",
+   "qualification": "Sport",
+   "earliest": 450,
+   "latest": 1050,
+   "max_per_day": 2
+  },
+  {
+   "id": "K06",
+   "name": "Progressive Muskelentspannung",
+   "category": "Entspannung",
+   "duration": 45,
+   "max_participants": 12,
+   "room_feature": "Entspannung",
+   "qualification": "Psychologie",
+   "earliest": 480,
+   "latest": 1050,
+   "max_per_day": 2
+  },
+  {
+   "id": "K07",
+   "name": "Stressbewältigung (Gruppe)",
+   "category": "Psychologie",
+   "duration": 60,
+   "max_participants": 10,
+   "room_feature": "Gruppe",
+   "qualification": "Psychologie",
+   "earliest": 480,
+   "latest": 1050,
+   "max_per_day": 2
+  },
+  {
+   "id": "K08",
+   "name": "Ergotherapie Gruppe",
+   "category": "Ergotherapie",
+   "duration": 45,
+   "max_participants": 8,
+   "room_feature": "Ergo",
+   "qualification": "Ergo",
+   "earliest": 480,
+   "latest": 1020,
+   "max_per_day": 3
+  },
+  {
+   "id": "K09",
+   "name": "Lehrküche",
+   "category": "Ernährung",
+   "duration": 90,
+   "max_participants": 8,
+   "room_feature": "Küche",
+   "qualification": "Ernährung",
+   "earliest": 540,
+   "latest": 990,
+   "max_per_day": 1
+  },
+  {
+   "id": "K10",
+   "name": "Ernährungsvortrag",
+   "category": "Schulung",
+   "duration": 45,
+   "max_participants": 40,
+   "room_feature": "Vortrag",
+   "qualification": "Ernährung",
+   "earliest": 780,
+   "latest": 1050,
+   "max_per_day": 1
+  },
+  {
+   "id": "K11",
+   "name": "Arztvortrag Gesundheit",
+   "category": "Schulung",
+   "duration": 45,
+   "max_participants": 45,
+   "room_feature": "Vortrag",
+   "qualification": "Arzt",
+   "earliest": 780,
+   "latest": 1050,
+   "max_per_day": 1
+  },
+  {
+   "id": "K12",
+   "name": "Einzel-Physiotherapie",
+   "category": "Einzeltherapie",
+   "duration": 30,
+   "max_participants": 1,
+   "room_feature": "Einzel",
+   "qualification": "Physio",
+   "earliest": 450,
+   "latest": 1050,
+   "max_per_day": 6
+  },
+  {
+   "id": "K13",
+   "name": "Psychologisches Einzelgespräch",
+   "category": "Einzeltherapie",
+   "duration": 50,
+   "max_participants": 1,
+   "room_feature": "Gespräch",
+   "qualification": "Psychologie",
+   "earliest": 480,
+   "latest": 1050,
+   "max_per_day": 6
+  }
+ ],
+ "patients": [
+  {
+   "id": "P001",
+   "name": "P-001 · D. L.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P002",
+   "name": "P-002 · C. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P003",
+   "name": "P-003 · W. B.",
+   "station": "Orthopädie",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 1,
+    "K03": 1,
+    "K04": 1,
+    "K12": 1,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P004",
+   "name": "P-004 · E. J.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P005",
+   "name": "P-005 · W. G.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 2,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P006",
+   "name": "P-006 · T. N.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P007",
+   "name": "P-007 · F. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P008",
+   "name": "P-008 · C. D.",
+   "station": "Orthopädie",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 1,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P009",
+   "name": "P-009 · C. T.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P010",
+   "name": "P-010 · P. C.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P011",
+   "name": "P-011 · J. W.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P012",
+   "name": "P-012 · P. L.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P013",
+   "name": "P-013 · E. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P014",
+   "name": "P-014 · I. E.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P015",
+   "name": "P-015 · M. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P016",
+   "name": "P-016 · W. F.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P017",
+   "name": "P-017 · K. E.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P018",
+   "name": "P-018 · M. D.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P019",
+   "name": "P-019 · P. F.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P020",
+   "name": "P-020 · T. D.",
+   "station": "Orthopädie",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 1,
+    "K03": 1,
+    "K04": 1,
+    "K12": 1,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P021",
+   "name": "P-021 · E. I.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P022",
+   "name": "P-022 · R. P.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P023",
+   "name": "P-023 · I. R.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P024",
+   "name": "P-024 · T. A.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P025",
+   "name": "P-025 · L. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P026",
+   "name": "P-026 · M. H.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P027",
+   "name": "P-027 · R. I.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P028",
+   "name": "P-028 · L. C.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 2,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P029",
+   "name": "P-029 · A. R.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P030",
+   "name": "P-030 · G. R.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P031",
+   "name": "P-031 · C. F.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P032",
+   "name": "P-032 · E. R.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P033",
+   "name": "P-033 · D. S.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 2,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P034",
+   "name": "P-034 · G. J.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 2,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1,
+    "K05": 1
+   }
+  },
+  {
+   "id": "P035",
+   "name": "P-035 · B. L.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 2,
+    "K12": 3,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P036",
+   "name": "P-036 · A. P.",
+   "station": "Orthopädie",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K01": 3,
+    "K02": 2,
+    "K03": 3,
+    "K04": 1,
+    "K12": 2,
+    "K10": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P037",
+   "name": "P-037 · E. R.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P038",
+   "name": "P-038 · S. S.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P039",
+   "name": "P-039 · G. I.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P040",
+   "name": "P-040 · C. P.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 1,
+    "K07": 1,
+    "K13": 1,
+    "K08": 1,
+    "K05": 1,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P041",
+   "name": "P-041 · T. R.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P042",
+   "name": "P-042 · I. T.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P043",
+   "name": "P-043 · D. M.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P044",
+   "name": "P-044 · G. J.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P045",
+   "name": "P-045 · L. E.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P046",
+   "name": "P-046 · D. M.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P047",
+   "name": "P-047 · F. N.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P048",
+   "name": "P-048 · K. C.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P049",
+   "name": "P-049 · A. M.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P050",
+   "name": "P-050 · H. D.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P051",
+   "name": "P-051 · I. E.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 1,
+    "K13": 1,
+    "K08": 1,
+    "K05": 1,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1
+   }
+  },
+  {
+   "id": "P052",
+   "name": "P-052 · S. W.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1
+   }
+  },
+  {
+   "id": "P053",
+   "name": "P-053 · F. N.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P054",
+   "name": "P-054 · I. C.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P055",
+   "name": "P-055 · P. A.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1
+   }
+  },
+  {
+   "id": "P056",
+   "name": "P-056 · E. B.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P057",
+   "name": "P-057 · I. B.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P058",
+   "name": "P-058 · G. J.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P059",
+   "name": "P-059 · I. B.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K09": 1
+   }
+  },
+  {
+   "id": "P060",
+   "name": "P-060 · P. D.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 1,
+    "K07": 1,
+    "K13": 1,
+    "K08": 1,
+    "K05": 1,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P061",
+   "name": "P-061 · M. S.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 3,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1
+   }
+  },
+  {
+   "id": "P062",
+   "name": "P-062 · E. M.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P063",
+   "name": "P-063 · I. N.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do",
+    "Fr"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  },
+  {
+   "id": "P064",
+   "name": "P-064 · S. J.",
+   "station": "Psychosomatik",
+   "days": [
+    "Mo",
+    "Di",
+    "Mi",
+    "Do"
+   ],
+   "max_minutes_day": 240,
+   "prescriptions": {
+    "K06": 2,
+    "K07": 2,
+    "K13": 2,
+    "K08": 2,
+    "K05": 2,
+    "K04": 1,
+    "K11": 1,
+    "K10": 1
+   }
+  }
+ ]
+}
